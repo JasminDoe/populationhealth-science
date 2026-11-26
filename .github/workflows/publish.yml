@@ -21,7 +21,7 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Checkout source
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - name: Install Quarto
         uses: quarto-dev/quarto-actions/setup@v2
       - name: Download high-resolution timeline logos
@@ -41,11 +41,17 @@ jobs:
           cp -a images/timeline/. _site/images/timeline/
       # GitHub Pages will deploy the output in _site; do not edit _site manually.
       - name: Configure GitHub Pages
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
       - name: Upload site to Pages
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: _site
+          name: github-pages-${{ github.run_attempt }}
+          include-hidden-files: true
+      - name: Allow Pages artifact to propagate
+        run: sleep 15
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
