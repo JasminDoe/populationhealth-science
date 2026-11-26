@@ -52,7 +52,9 @@ body:has(.phs-contact-layout) #title-block-header { display: none; }
 
 ::: {.phs-contact-page}
 
-I’m always happy to hear you! Whether you would like to discuss a possible collaboration, exchange ideas, or simply say hello, feel free to contact me through LinkedIn.
+I’m always happy to hear from you! Whether you would like to discuss a possible collaboration, exchange ideas, or simply say hello, feel free to get in touch.
+
+**Email:** [doenicke@populationhealth.science](mailto:doenicke@populationhealth.science)
 
 ## Statistical consulting
 
