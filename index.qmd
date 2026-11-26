@@ -25,14 +25,6 @@ Understanding health, beyond the individual.
 My research connects people's lives, the contexts they live in, and the methods we use to understand them.
 ::::
 
-:::: {.phs-intro-affiliation}
-Research Associate · Department of Medical Statistics ·  
-University Medical Center Göttingen
-
-::::
-
-[Work Homepage](https://medstat.umg.eu/en/mitarbeiter-seiten/jasmin-doenicke/){.phs-intro-button}
-
 :::::
 
 ::::::
@@ -333,9 +325,9 @@ SELECTED PUBLICATIONS
 
 ---
 
-**Global, regional, and national burden of exposure to chewing tobacco, 1990–2023**  
-*The Lancet Global Health, 2026*  
-[PDF ↗](https://doi.org/10.1016/j.langlo.2026.104043)
+**Global Burden of Anorexia Nervosa and Bulimia Nervosa, 1990 to 2023, With Forecasts to 2050: A Global Burden of Disease Study 2023 Analysis**  
+*JAMA Psychiatry, 2026*  
+[PDF ↗](https://doi.org/10.1001/jamapsychiatry.2026.3457)
 
 ---
 
